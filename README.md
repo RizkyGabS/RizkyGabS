@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently studying at **University of Amikom Yogyakarta**<br><br>🌱 I’m currently learning **Cloud Computing**<br><br>⚡ Fun fact **I am left-handed**
+🔭 I’m currently working at **ZettaByte Pte Ltd**<br><br>🌱 I’m currently learning **Frontier Development Engineering**<br><br>⚡ Fun fact **I am left-handed**
 
 
 ## 🌐 Socials:
